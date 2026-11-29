@@ -3,7 +3,7 @@
 **Version 1.0.0** · native plugin · Downloads:
 [move-full-chests-1.0.0.zip](move-full-chests-1.0.0.zip) (solo, hosts, servers without Kiln) ·
 [move-full-chests-server-kiln-1.0.0.zip](move-full-chests-server-kiln-1.0.0.zip) (Kiln servers)
-(or from [Releases](https://github.com/MicDrop7/Enshrouded-Move-Full-Chests/releases/tag/v1.0.0))
+(or from [Releases](https://github.com/MicDrop7/Enshrouded-Move-Full-Chests/releases/tag/v1.0.0) · Nexus Mods: [mods/453](https://www.nexusmods.com/enshrouded/mods/453))
 
 > **Before you use it:**
 > - **Back up your save first.** Solo: your save folder. Server: the savegame folder.
