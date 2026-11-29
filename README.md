@@ -91,6 +91,8 @@ If it says **plugin OFF**, a game update changed the code the mod needs. The gam
 - Works with the player chests you build: Small to Enormous, magic or not, and the Wooden and Silver Chest. Quick
   Stack Stations are not included.
 - The items go into the next chest of the **same kind** you place.
+- **Moving to another base:** pick the chest up, teleport to another flame altar and place it there. You can carry
+  several full chests in one trip.
 - **Multiplayer:** the items go to the player who picked the chest up. After a server or game restart the mod no
   longer knows who that was, so the next player who places a chest of that kind gets them.
 - If your backpack has no room for the chest, the game refuses the pickup as usual and the items stay in the chest.

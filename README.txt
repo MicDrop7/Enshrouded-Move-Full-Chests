@@ -51,6 +51,8 @@ GOOD TO KNOW
   * Works with the player chests you build (Small to Enormous, magic or not,
     Wooden and Silver Chest). Quick Stack Stations are not included.
   * The items go into the next chest of the SAME kind you place.
+  * Moving to another base: pick the chest up, teleport to another flame
+    altar and place it there. You can carry several full chests in one trip.
   * Multiplayer: the items go to the player who picked the chest up. After a
     server or game restart the mod no longer knows who that was, so the next
     player who places a chest of that kind gets them.
