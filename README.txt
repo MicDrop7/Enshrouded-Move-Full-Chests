@@ -1,10 +1,15 @@
-MOVE FULL CHESTS 1.0.0 - Enshrouded mod
+MOVE FULL CHESTS 1.0.1 - Enshrouded mod
 
 Pick up a chest WITH its items. Normally the game only lets you pick up an
 empty chest. With this mod, the normal "pick up" prompt also works on a chest
 that still holds items: the chest goes into your backpack, and when you place
 it again the items are back inside, in the same slots.
 Empty chests work exactly as before.
+
+WHAT'S NEW IN 1.0.1
+  * Works with the Enshrouded update of 1 December 2026 (game 1.0.2.0) and
+    the hotfix 1.0.2.3.
+    1.0.0 switches itself off on that version ("move handler missing").
 
 BEFORE YOU USE IT
   * BACK UP YOUR SAVE first (solo: your save folder; server: the savegame folder).

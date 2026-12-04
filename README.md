@@ -1,9 +1,12 @@
 # Move Full Chests
 
-**Version 1.0.0** · native plugin · Downloads:
-[move-full-chests-1.0.0.zip](move-full-chests-1.0.0.zip) (solo, hosts, servers without Kiln) ·
-[move-full-chests-server-kiln-1.0.0.zip](move-full-chests-server-kiln-1.0.0.zip) (Kiln servers)
-(or from [Releases](https://github.com/MicDrop7/Enshrouded-Move-Full-Chests/releases/tag/v1.0.0) · Nexus Mods: [mods/453](https://www.nexusmods.com/enshrouded/mods/453))
+**Version 1.0.1** · native plugin · Downloads:
+[move-full-chests-1.0.1.zip](move-full-chests-1.0.1.zip) (solo, hosts, servers without Kiln) ·
+[move-full-chests-server-kiln-1.0.1.zip](move-full-chests-server-kiln-1.0.1.zip) (Kiln servers)
+(or from [Releases](https://github.com/MicDrop7/Enshrouded-Move-Full-Chests/releases/tag/v1.0.1) · Nexus Mods: [mods/453](https://www.nexusmods.com/enshrouded/mods/453))
+
+> **1.0.1:** works with the Enshrouded update of 1 December 2026 (game 1.0.2.0) and the hotfix
+> 1.0.2.3. 1.0.0 switches itself off on those versions (log: "move handler missing"), so update to 1.0.1.
 
 > **Before you use it:**
 > - **Back up your save first.** Solo: your save folder. Server: the savegame folder.
@@ -46,7 +49,7 @@ join do not need it.
 ### Solo, or hosting a co-op world
 
 1. Back up your saves.
-2. Extract `move-full-chests-1.0.0.zip` into the game folder (the one with `enshrouded.exe`), so you have:
+2. Extract `move-full-chests-1.0.1.zip` into the game folder (the one with `enshrouded.exe`), so you have:
    ```
    ...\steamapps\common\Enshrouded\Scripts\MoveFullChests.asi
    ```
@@ -55,7 +58,7 @@ join do not need it.
 ### Dedicated server with Kiln
 
 1. Stop the server and back up its savegame folder.
-2. Extract `move-full-chests-server-kiln-1.0.0.zip` into the server folder (the one with `enshrouded_server.exe`):
+2. Extract `move-full-chests-server-kiln-1.0.1.zip` into the server folder (the one with `enshrouded_server.exe`):
    ```
    <server>\kiln\native\MoveFullChests\MoveFullChests.dll
    ```
@@ -66,7 +69,7 @@ join do not need it.
 The server needs the Ultimate ASI Loader (`dinput8.dll`) next to `enshrouded_server.exe`.
 
 1. Stop the server and back up its savegame folder.
-2. Extract `move-full-chests-1.0.0.zip` into the server folder:
+2. Extract `move-full-chests-1.0.1.zip` into the server folder:
    ```
    <server>\Scripts\MoveFullChests.asi
    ```
