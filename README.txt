@@ -1,4 +1,4 @@
-MOVE FULL CHESTS 1.0.1 - Enshrouded mod
+MOVE FULL CHESTS 1.0.2 - Enshrouded mod
 
 Pick up a chest WITH its items. Normally the game only lets you pick up an
 empty chest. With this mod, the normal "pick up" prompt also works on a chest
@@ -6,10 +6,16 @@ that still holds items: the chest goes into your backpack, and when you place
 it again the items are back inside, in the same slots.
 Empty chests work exactly as before.
 
+WHAT'S NEW IN 1.0.2
+  * Kiln in your own game: the Kiln zip (now move-full-chests-kiln-<version>.zip)
+    works in solo and when you host, not only on dedicated servers.
+  * If you have both the Scripts copy and the Kiln copy, only one of them runs
+    (the log says which copy stayed off).
+
 WHAT'S NEW IN 1.0.1
   * Works with the Enshrouded update of 1 December 2026 (game 1.0.2.0) and
-    the hotfix 1.0.2.3.
-    1.0.0 switches itself off on that version ("move handler missing").
+    the hotfix 1.0.2.3. 1.0.0 switches itself off on those versions
+    ("move handler missing").
 
 BEFORE YOU USE IT
   * BACK UP YOUR SAVE first (solo: your save folder; server: the savegame folder).
@@ -29,17 +35,18 @@ HOW IT WORKS
   part of the world and saved with it.
 
 REQUIRES
-  Ultimate ASI Loader (dinput8.dll or winmm.dll in the game folder).
-  Dedicated servers can use Kiln instead (see INSTALL).
+  Ultimate ASI Loader (dinput8.dll or winmm.dll in the game folder),
+  OR Kiln (game or dedicated server; see INSTALL).
 
 INSTALL
   The mod runs where the world runs: your game in solo or when you host co-op,
   or the dedicated server. Players who join do not need it.
   Solo and hosts (move-full-chests-<version>.zip):
     Copy the "Scripts" folder into the game folder (the one with enshrouded.exe).
-  Dedicated server with Kiln (move-full-chests-server-kiln-<version>.zip):
-    Copy the "kiln" folder into the server folder (the one with
-    enshrouded_server.exe). Kiln loads kiln\native\MoveFullChests by itself.
+  Kiln, in your game or on a dedicated server (move-full-chests-kiln-<version>.zip):
+    Copy the "kiln" folder into the game folder (enshrouded.exe) or the server
+    folder (enshrouded_server.exe). Kiln loads kiln\native\MoveFullChests by itself.
+    Use one zip or the other, not both.
   Dedicated server without Kiln: use the first zip. The server needs the
     Ultimate ASI Loader (dinput8.dll) next to enshrouded_server.exe.
 

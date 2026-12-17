@@ -1,12 +1,12 @@
 # Move Full Chests
 
-**Version 1.0.1** · native plugin · Downloads:
-[move-full-chests-1.0.1.zip](move-full-chests-1.0.1.zip) (solo, hosts, servers without Kiln) ·
-[move-full-chests-server-kiln-1.0.1.zip](move-full-chests-server-kiln-1.0.1.zip) (Kiln servers)
-(or from [Releases](https://github.com/MicDrop7/Enshrouded-Move-Full-Chests/releases/tag/v1.0.1) · Nexus Mods: [mods/453](https://www.nexusmods.com/enshrouded/mods/453))
+**Version 1.0.2** · native plugin · Downloads:
+[move-full-chests-1.0.2.zip](move-full-chests-1.0.2.zip) (Ultimate ASI Loader: solo, hosts, servers) ·
+[move-full-chests-kiln-1.0.2.zip](move-full-chests-kiln-1.0.2.zip) (Kiln: your game or a server)
+(or from [Releases](https://github.com/MicDrop7/Enshrouded-Move-Full-Chests/releases/tag/v1.0.2) · Nexus Mods: [mods/453](https://www.nexusmods.com/enshrouded/mods/453))
 
-> **1.0.1:** works with the Enshrouded update of 1 December 2026 (game 1.0.2.0) and the hotfix
-> 1.0.2.3. 1.0.0 switches itself off on those versions (log: "move handler missing"), so update to 1.0.1.
+> **1.0.2:** the Kiln zip now also works in your own game (solo and hosting), not only on dedicated servers.
+> 1.0.1 and later work with the Enshrouded update of 1 December 2026 (game 1.0.2.0) and its hotfixes.
 
 > **Before you use it:**
 > - **Back up your save first.** Solo: your save folder. Server: the savegame folder.
@@ -40,25 +40,36 @@ join do not need it.
 ## Requirements
 
 - **Ultimate ASI Loader (x64)**: <https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases>. Its dll
-  (`dinput8.dll` or `winmm.dll`) goes next to the `.exe`. Solo, hosts and servers without Kiln. If you already have a
+  (`dinput8.dll` or `winmm.dll`) goes next to the `.exe`. Needed for the main zip. If you already have a
   `Scripts` folder with other `.asi` mods, you have it.
-- **Kiln** by Frostdev: <https://www.nexusmods.com/enshrouded/mods/301>. Only for servers using the server-kiln zip.
+- **Kiln** by Frostdev: <https://www.nexusmods.com/enshrouded/mods/301>. Only if you use the Kiln zip (in your game or on a server).
 
 ## Installation
 
 ### Solo, or hosting a co-op world
 
 1. Back up your saves.
-2. Extract `move-full-chests-1.0.1.zip` into the game folder (the one with `enshrouded.exe`), so you have:
+2. Extract `move-full-chests-1.0.2.zip` into the game folder (the one with `enshrouded.exe`), so you have:
    ```
    ...\steamapps\common\Enshrouded\Scripts\MoveFullChests.asi
    ```
 3. Start the game and try it on a chest with a few cheap items.
 
+### Solo or hosting, with Kiln
+
+1. Back up your saves.
+2. Extract `move-full-chests-kiln-1.0.2.zip` into the game folder:
+   ```
+   ...\steamapps\common\Enshrouded\kiln\native\MoveFullChests\MoveFullChests.dll
+   ```
+3. Start the game through Kiln and try it on a chest with a few cheap items.
+
+Use the Kiln zip or the main zip, not both. If both copies are there, only one runs and the log says which stayed off.
+
 ### Dedicated server with Kiln
 
 1. Stop the server and back up its savegame folder.
-2. Extract `move-full-chests-server-kiln-1.0.1.zip` into the server folder (the one with `enshrouded_server.exe`):
+2. Extract `move-full-chests-kiln-1.0.2.zip` into the server folder (the one with `enshrouded_server.exe`):
    ```
    <server>\kiln\native\MoveFullChests\MoveFullChests.dll
    ```
@@ -69,7 +80,7 @@ join do not need it.
 The server needs the Ultimate ASI Loader (`dinput8.dll`) next to `enshrouded_server.exe`.
 
 1. Stop the server and back up its savegame folder.
-2. Extract `move-full-chests-1.0.1.zip` into the server folder:
+2. Extract `move-full-chests-1.0.2.zip` into the server folder:
    ```
    <server>\Scripts\MoveFullChests.asi
    ```
@@ -108,8 +119,8 @@ a chest of that kind to get them back.
 
 ## Credits
 
-- Ultimate ASI Loader by ThirteenAG: required for solo, hosts and servers without Kiln, not included.
-- Kiln by Frostdev: for Kiln servers, not included.
+- Ultimate ASI Loader by ThirteenAG: for the main zip, not included.
+- Kiln by Frostdev: for the Kiln zip, not included.
 
 ---
 
